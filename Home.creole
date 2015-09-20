@@ -1,0 +1,5 @@
+# Lexical Analysis
+
+The first phase of scanner works as a text scanner. This phase scans the source code as a stream of characters and converts it into meaningful lexemes. Lexical analyzer represents these lexemes in the form of tokens as:
+
+<token-name, attribute-value>
